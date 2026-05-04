@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Assistant UI</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+
+        <h1 class="title"> AI ChatBot</h1>
+
+        <div class="tabs">
+            <button class="tab active" data-tab="chat">chat</button>
+            <button class="tab" data-tab="caption">image-description</button>
+            <button class="tab" data-tab="qa">image-qa</button>
+        </div>
+
+        <!-- CHAT -->
+        <div id="chat" class="tab-content active">
+            <div class="chat-box" id="chat-box"></div>
+
+            <div class="chat-input">
+                <input type="text" id="chat-input-text" placeholder="enter your message..." />
+                <button onclick="sendChat()">send</button>
+            </div>
+        </div>
+
+        <!-- CAPTION -->
+        <div id="caption" class="tab-content">
+            <input type="file" id="caption-file" accept="image/*">
+            <button onclick="sendCaption()">upload</button>
+
+            <div class="result" id="caption-result"></div>
+        </div>
+
+        <!-- IMAGE QA -->
+        <div id="qa" class="tab-content">
+            <input type="file" id="qa-file" accept="image/*">
+
+            <input type="text" id="qa-question" placeholder="enter your message...">
+
+            <button onclick="sendQA()">send</button>
+
+            <div class="result" id="qa-result"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

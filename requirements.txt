@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+groq
+pydantic
+python-dotenv
+transformers
+torch
+Pillow
+python-multipart
